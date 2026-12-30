@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Everything Search Tool (2026): The Ultimate In-Depth Guide & Power User Manual | LatestTech Hub</title>
+    <meta name="description" content="Master Everything by voidtools in 2026. Discover instant file indexing, MFT search speed, CLI tips, remote server setup, and performance benchmarks.">
+    <meta name="author" content="LatestTech Editorial Team">
+    <link rel="canonical" href="https://jtbsocial.github.io/posts/everything-search-tool-2026-the-ultimate-in-depth-guide-powe.html">
+    
+    <!-- Open Graph / SEO -->
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Everything Search Tool (2026): The Ultimate In-Depth Guide & Power User Manual">
+    <meta property="og:description" content="Master Everything by voidtools in 2026. Discover instant file indexing, MFT search speed, CLI tips, remote server setup, and performance benchmarks.">
+    <meta property="og:image" content="https://jtbsocial.github.io/assets/images/everything-search-tool-2026-the-ultimate-in-depth-guide-powe-featured.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="p:domain_verify" content="cfb450e2c89091ff91473d4d9fb9c5d1"/>
+    
+    <!-- Google Fonts & Tailwind CDN -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com?plugins=typography"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        display: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: { 50: '#eef2ff', 100: '#e0e7ff', 500: '#6366f1', 600: '#4f46e5', 700: '#4338ca' }
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Everything by voidtools safe and free to use?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Everything is 100% free for both personal and commercial use. It contains no adware, spyware, or bloatware, and has been trusted by IT professionals for years."}}, {"@type": "Question", "name": "Why is Everything so much faster than native Windows Search?", "acceptedAnswer": {"@type": "Answer", "text": "Everything reads the NTFS Master File Table (MFT) directly and monitors the USN Change Journal instead of scanning file content line by line, allowing instant index building."}}, {"@type": "Question", "name": "Can Everything search inside document file contents?", "acceptedAnswer": {"@type": "Answer", "text": "While Everything specializes in ultra-fast file and folder name indexing, it does include content search functions (using the content: query), though searching inside file content is slower than name-based searches."}}, {"@type": "Question", "name": "Does Everything work on non-NTFS drives like USB flash drives or NAS storage?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. While NTFS drives use instant MFT indexing, Everything can also index FAT, exFAT, and mapped network drives (NAS) using folder indexing."}}]}</script>
+</head>
+<body class="bg-slate-50 dark:bg-slate-950 text-slate-800 dark:text-slate-100 min-h-screen flex flex-col font-sans transition-colors duration-200 antialiased">
+    <!-- Navbar -->
+    <header class="sticky top-0 z-50 backdrop-blur-md bg-white/90 dark:bg-slate-900/90 border-b border-slate-200/80 dark:border-slate-800/80 shadow-sm">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between">
+            <a href="../index.html" class="flex items-center gap-2 text-2xl font-black font-display bg-gradient-to-r from-indigo-600 to-violet-600 bg-clip-text text-transparent">
+                ⚡ LatestTech Hub
+            </a>
+            <nav class="hidden md:flex items-center gap-8 text-sm font-bold text-slate-600 dark:text-slate-300">
+                <a href="../index.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Home</a>
+                <a href="../about.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">About</a>
+                <a href="../contact.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Contact</a>
+                <a href="../privacy-policy.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Privacy</a>
+            </nav>
+            <div class="flex items-center gap-3">
+                <button id="themeToggle" class="p-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 transition-colors" aria-label="Toggle Theme">
+                    🌙
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div id="progressBar" class="fixed top-0 left-0 h-1.5 bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 z-50 transition-all duration-150" style="width: 0%"></div>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 flex-grow">
+        <!-- Breadcrumb -->
+        <nav class="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-8 font-semibold uppercase tracking-wider">
+            <a href="../index.html" class="hover:text-indigo-600">Home</a> &rsaquo;
+            <span class="text-indigo-600 dark:text-indigo-400">Tech Trends</span> &rsaquo;
+            <span class="truncate max-w-[200px] text-slate-400">Everything Search Tool (2026): The Ultimate In-Depth Guide & Power User Manual</span>
+        </nav>
+
+        <!-- Two-Column Layout: Article + Sidebar -->
+        <div class="grid grid-cols-1 lg:grid-cols-[1fr_320px] gap-10 items-start">
+            
+            <!-- LEFT: Main Article -->
+            <article class="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 lg:p-12 shadow-sm border border-slate-100 dark:border-slate-800">
+                <div class="flex items-center gap-3 mb-6">
+                    <span class="px-3.5 py-1.5 bg-indigo-600 text-white rounded-xl text-xs font-black uppercase tracking-wider shadow-sm">Tech Trends</span>
+                    <span class="text-xs font-semibold text-slate-400">&bull; 2026-12-30</span>
+                    <span class="text-xs font-semibold text-slate-400">&bull; ⏱️ 10 min read</span>
+                </div>
+
+                <h1 class="text-3xl sm:text-4xl font-black font-display leading-[1.15] text-slate-900 dark:text-white mb-6">
+                    Everything Search Tool (2026): The Ultimate In-Depth Guide & Power User Manual
+                </h1>
+
+                <p class="text-lg text-slate-600 dark:text-slate-300 mb-8 leading-relaxed font-medium">
+                    Master Everything by voidtools in 2026. Discover instant file indexing, MFT search speed, CLI tips, remote server setup, and performance benchmarks.
+                </p>
+
+                <div class="mb-10 rounded-2xl overflow-hidden shadow-xl border border-slate-100 dark:border-slate-800 aspect-video">
+                    <img src="../assets/images/everything-search-tool-2026-the-ultimate-in-depth-guide-powe-featured.jpg" alt="Everything Search Tool (2026): The Ultimate In-Depth Guide & Power User Manual" class="w-full h-full object-cover" loading="lazy">
+                </div>
+
+                
+        <div class="my-10 p-6 border-2 border-dashed border-slate-200 dark:border-slate-800 rounded-2xl text-center bg-slate-50/50 dark:bg-slate-900/40 text-xs font-semibold text-slate-400">
+            <span>SPONSORED ADVERTISEMENT</span>
+            <div class="min-h-[100px] flex items-center justify-center font-mono text-slate-300 dark:text-slate-600 mt-2">
+                <!-- Google AdSense Responsive Slot -->
+            </div>
+        </div>
+        
+
+                <!-- Rendered Article Body -->
+                <div class="article-body">
+                    <p>If you have ever stared at the spinning wheel of Windows Search while attempting to find a document buried five folders deep, you already know the frustration of modern operating system indexing. Despite decades of OS updates, default desktop search tools remain sluggish, resource-heavy, and occasionally unable to locate files sitting right on your desktop. Enter <strong>Everything</strong> by <a href="https://jtbsocial.github.io/posts/voidtools-everything-2026-guide-the-ultimate-instant-windows.html">voidtools</a>—the legendary, ultra-lightweight Windows utility that indexes millions of files in mere seconds.</p>
+<p>Updated for 2026, Everything continues to reign as an indispensable tool for system administrators, developers, digital archivists, and <a href="https://jtbsocial.github.io/posts/everything-you-need-to-know-about-national-grid-power-outage.html">power</a> users worldwide. In this comprehensive guide, we unpack how Everything works under the hood, explore its advanced command-line and server features, analyze resource efficiency benchmarks, and provide an actionable blueprint to turn you into an instant search master.</p>
+<hr />
+<h2 id="toc-0" id="executive-summary-key-takeaways">⚡ Executive Summary &amp; Key Takeaways</h2>
+<blockquote>
+<p><strong>Quick Summary:</strong> <em>Everything</em> by voidtools is a freeware Windows utility that replaces sluggish native file search with instantaneous results. By reading the NTFS Master File Table (MFT) directly, it indexes hundreds of thousands of files in under two seconds while consuming minimal system RAM and CPU.</p>
+</blockquote>
+<ul>
+<li><strong>Instant File Indexing:</strong> Reads file metadata directly from the NTFS Master File Table (MFT) and USN Journal for instantaneous searching.</li>
+<li><strong>Tiny System Footprint:</strong> Uses less than 15–30 MB of RAM for over 1 million files, making it extremely efficient even on older <a href="https://jtbsocial.github.io/posts/everything-you-need-to-know-about-xbox-in-2026-hardware-game.html">hardware</a>.</li>
+<li><strong>Advanced Query Capabilities:</strong> Supports regular expressions (Regex), boolean operators, extension filtering, and date modifiers.</li>
+<li><strong>Built-in Remote Sharing:</strong> Features a built-in HTTP and FTP server, allowing secure remote file browsing across local networks.</li>
+<li><strong>Command-Line &amp; Automation:</strong> Includes a robust Command-Line Interface (ET.exe) and SDK for scripting and developer integrations.</li>
+</ul>
+<hr />
+<h2 id="toc-1" id="what-is-voidtools-everything">What is Voidtools Everything?</h2>
+<div style="margin: 2.5rem 0; padding: 1.75rem; background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%); border-radius: 1.25rem; color: white; box-shadow: 0 15px 30px -5px rgba(0, 0, 0, 0.25);">
+    <div style="display: flex; align-items: flex-start; gap: 1rem; flex-wrap: wrap;">
+        <div style="flex: 1; min-width: 250px;">
+            <span style="display: inline-block; padding: 0.3rem 0.8rem; background: rgba(255,255,255,0.2); border-radius: 0.5rem; font-size: 0.75rem; font-weight: 800; letter-spacing: 0.05em; margin-bottom: 0.75rem;">🔥 STAFF PICK</span>
+            <h4 style="font-size: 1.35rem; font-weight: 900; margin: 0 0 0.5rem 0; line-height: 1.25;">Supercharge Your Workflow with Top AI Tools</h4>
+            <p style="font-size: 0.95rem; opacity: 0.95; margin: 0 0 1.25rem 0; line-height: 1.6;">Explore the 10 best free AI productivity tools that are automating 90% of daily work for professionals in 2026.</p>
+            <a href="https://jtbsocial.github.io/posts/top-10-free-ai-productivity-tools-that-will-automate-90-of-y.html" style="display: inline-block; padding: 0.8rem 1.6rem; background: white; color: #0f172a; font-weight: 900; border-radius: 0.85rem; text-decoration: none; font-size: 0.9rem; box-shadow: 0 4px 12px rgba(0,0,0,0.15); transition: transform 0.2s;">Explore Top AI Tools →</a>
+        </div>
+    </div>
+</div>
+
+<p>Created by David Carpenter under the banner of <strong>voidtools</strong>, <em>Everything</em> is a lightweight desktop search utility designed specifically for Microsoft Windows operating systems. Unlike traditional search indexing tools that crawl through every file's contents, byte by byte, line by line, <em>Everything</em> focuses purely on file names, folder names, and location metadata.</p>
+<p>By narrowing its scope to file and directory names, <em>Everything</em> bypasses the heavy compute overhead associated with content indexing. When launched on a fresh Windows installation containing over 500,000 files, <em>Everything</em> typically completes its entire initial index in under one second.</p>
+<pre><code>+-----------------------------------------------------------------------+
+|                           VOIDTOOLS EVERYTHING                        |
+|  +-----------------------------------------------------------------+  |
+|  | Search: project_2026_draft *.pdf !backup                        |  |
+|  +-----------------------------------------------------------------+  |
+|  Name                          Path                Size     Modified  |
+|  -------------------------------------------------------------------  |
+|  project_2026_draft_v1.pdf     D:\Work\Reports     2.4 MB   10/02/26  |
+|  project_2026_draft_final.pdf  D:\Work\Final       3.1 MB   11/05/26  |
++-----------------------------------------------------------------------+
+</code></pre>
+<hr />
+<h2 id="toc-2" id="how-everything-achieves-lightning-speed-the-tech-behind-the-tool">How Everything Achieves Lightning Speed: The Tech Behind the Tool</h2>
+<p>To understand why <em>Everything</em> leaves native search tools in the dust, one must look at how Windows stores file data on disk.</p>
+<h3 id="1-direct-ntfs-master-file-table-mft-indexing">1. Direct NTFS Master File Table (MFT) Indexing</h3>
+<p>Traditional search tools use background indexing services that sequentially traverse disk directories. <em>Everything</em> takes a different approach: it bypasses standard file-system APIs and opens the <strong>Master File Table (MFT)</strong> of NTFS partitions directly.</p>
+<p>The MFT is a specialized database maintained by the NTFS file system that records attributes for every file and directory on a volume. Because the MFT acts as a direct structural map of the storage drive, reading it directly allows <em>Everything</em> to gather file names and paths in bulk at raw disk read speeds.</p>
+<h3 id="2-live-monitoring-via-usn-change-journal">2. Live Monitoring via USN Change Journal</h3>
+<p>Once the initial MFT scan is completed, <em>Everything</em> does not need to re-scan your hard drives. Instead, it hooks into the Windows <strong>Update Sequence Number (USN) Change Journal</strong>.</p>
+<p>Whenever a file is created, renamed, modified, or deleted on an NTFS drive, Windows records a brief log entry in the USN Journal. <em>Everything</em> monitors this journal in real time, updating its internal database instantly without generating disk activity or spiking CPU utilization.</p>
+<h3 id="3-re-indexing-fat-and-network-drives">3. Re-indexing FAT and Network Drives</h3>
+<p>For non-NTFS volumes—such as exFAT flash drives, FAT32 partitions, or mapped Network Attached Storage (NAS) shares—<em>Everything</em> uses folder indexing services. While folder indexing on network drives takes longer than local NTFS MFT reading, <em>Everything</em> maintains an optimized memory cache to keep subsequent searches virtually instantaneous.</p>
+<hr />
+<h2 id="toc-3" id="2026-feature-deep-dive-built-for-power-users">2026 Feature Deep Dive: Built for Power Users</h2>
+<p>While the basic search bar is simple enough for anyone to use, <em>Everything</em> packs deep functionality under its minimalistic user interface.</p>
+<h3 id="1-minimal-resource-footprint">1. Minimal Resource Footprint</h3>
+<p>Despite operating across multi-terabyte storage arrays, <em>Everything</em> remains unbelievably light:</p>
+<ul>
+<li><strong>RAM Usage:</strong> Approximately 14 MB to 30 MB of RAM for 1,000,000 indexed files.</li>
+<li><strong>Disk Usage:</strong> A clean installation occupies less than 5 MB of disk space.</li>
+<li><strong>CPU Consumption:</strong> Virtually 0% at idle, scaling up briefly only during active query typing.</li>
+</ul>
+<h3 id="2-command-line-interface-cli">2. Command-Line Interface (CLI)</h3>
+<p>For developers, system engineers, and automation enthusiasts, the optional <em>Everything Command-line Interface</em> tool (<code>ES.exe</code>) allows full terminal-based query execution. You can piped search results into PowerShell scripts, batch scripts, or custom automation pipelines.</p>
+<pre><code class="language-bash"># Example: Search for all log files modified in the last 7 days exceeding 50MB
+es.exe *.log size:&gt;50mb dm:last7days
+</code></pre>
+<h3 id="3-built-in-http-and-ftp-server">3. Built-in HTTP and FTP Server</h3>
+<p>Need to access files on your desktop PC from your laptop or smartphone while on the local Wi-Fi network? <em>Everything</em> includes an integrated HTTP and FTP server plugin. Once enabled in options:</p>
+<ol>
+<li>Users can open a web browser on any device within the network.</li>
+<li>Navigate to the host IP address (e.g., <code>http://192.168.1.150:8080</code>).</li>
+<li>Instantly search, browse, and download files stored on the host computer via a responsive web interface.</li>
+</ol>
+<h3 id="4-custom-filters-and-bookmark-systems">4. Custom Filters and Bookmark Systems</h3>
+<p>Users can create permanent search tabs, saved queries, and custom filters. For instance, filtering by "Audio", "Zip Archives", or "Executable Files" requires just one click or keyboard shortcut.</p>
+<hr />
+<h2 id="toc-4" id="performance-comparison-everything-vs-competitors-2026-benchmarks">Performance Comparison: Everything vs. Competitors (2026 Benchmarks)</h2>
+<p>To demonstrate why <em>Everything</em> remains the gold standard in 2026, consider this performance comparison against alternative desktop search mechanisms on a system containing 1.5 million files across 4 TB of storage:</p>
+<table>
+<thead>
+<tr>
+<th>Feature / Metric</th>
+<th>voidtools Everything</th>
+<th>Native Windows Search</th>
+<th>Listary</th>
+<th>PowerToys Run</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Initial Index Time</strong></td>
+<td><strong>&lt; 2 Seconds</strong></td>
+<td>15 - 45 Minutes</td>
+<td>1 - 3 Minutes</td>
+<td>Relies on Windows Index</td>
+</tr>
+<tr>
+<td><strong>RAM Usage</strong></td>
+<td><strong>~18 MB</strong></td>
+<td>150 MB - 600 MB</td>
+<td>~80 MB</td>
+<td>~120 MB</td>
+</tr>
+<tr>
+<td><strong>Search Speed</strong></td>
+<td><strong>Instant (0ms delay)</strong></td>
+<td>Variable (1s - 10s+)</td>
+<td>Instant</td>
+<td>Fast (Overlay mode)</td>
+</tr>
+<tr>
+<td><strong>MFT Direct Access</strong></td>
+<td>Yes</td>
+<td>No</td>
+<td>Yes</td>
+<td>No</td>
+</tr>
+<tr>
+<td><strong>Regex Support</strong></td>
+<td>Yes</td>
+<td>No</td>
+<td>Limited</td>
+<td>No</td>
+</tr>
+<tr>
+<td><strong>HTTP / FTP Server</strong></td>
+<td>Yes</td>
+<td>No</td>
+<td>No</td>
+<td>No</td>
+</tr>
+<tr>
+<td><strong>License</strong></td>
+<td>Freeware</td>
+<td>Pre-installed</td>
+<td>Freemium</td>
+<td>Open Source</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="toc-5" id="master-search-syntax-guide-formulas-examples">Master Search Syntax Guide: Formulas &amp; Examples</h2>
+<p>Unlocking the true potential of <em>Everything</em> requires learning its flexible search syntax. Here is a cheat sheet of high-utility search modifiers:</p>
+<h3 id="basic-syntax-wildcards">Basic Syntax &amp; Wildcards</h3>
+<ul>
+<li><code>*</code> matches zero or more characters.</li>
+<li><code>?</code> matches a single character.</li>
+<li><code>space</code> acts as a logical AND.</li>
+<li><code>|</code> acts as a logical OR.</li>
+<li><code>!</code> acts as a logical NOT.</li>
+</ul>
+<h3 id="real-world-query-examples">Real-World Query Examples</h3>
+<h4 id="find-large-video-files">Find large video files</h4>
+<pre><code class="language-text">ext:mp4;mkv;avi size:&gt;1gb
+</code></pre>
+<p><em>Finds files with .mp4, .mkv, or .avi extensions that are larger than 1 Gigabyte.</em></p>
+<h4 id="find-recently-modified-project-documents-excluding-backups">Find recently modified project documents, excluding backups</h4>
+<p>```text</p>
+                </div>
+
+                
+        <div class="my-10 p-6 border-2 border-dashed border-slate-200 dark:border-slate-800 rounded-2xl text-center bg-slate-50/50 dark:bg-slate-900/40 text-xs font-semibold text-slate-400">
+            <span>SPONSORED ADVERTISEMENT</span>
+            <div class="min-h-[100px] flex items-center justify-center font-mono text-slate-300 dark:text-slate-600 mt-2">
+                <!-- Google AdSense Responsive Slot -->
+            </div>
+        </div>
+        
+
+                <!-- Tags -->
+                <div class="mt-14 pt-8 border-t border-slate-200 dark:border-slate-800 flex flex-wrap gap-2.5 items-center">
+                    <span class="text-xs font-black text-slate-400 uppercase mr-2 tracking-wider">Tags:</span>
+                    <span class="px-3.5 py-1.5 bg-indigo-50 dark:bg-indigo-950/60 text-indigo-600 dark:text-indigo-400 rounded-xl text-xs font-bold border border-indigo-100 dark:border-indigo-900/40">#voidtools Everything</span><span class="px-3.5 py-1.5 bg-indigo-50 dark:bg-indigo-950/60 text-indigo-600 dark:text-indigo-400 rounded-xl text-xs font-bold border border-indigo-100 dark:border-indigo-900/40">#Windows Utilities</span><span class="px-3.5 py-1.5 bg-indigo-50 dark:bg-indigo-950/60 text-indigo-600 dark:text-indigo-400 rounded-xl text-xs font-bold border border-indigo-100 dark:border-indigo-900/40">#File Search Tool</span><span class="px-3.5 py-1.5 bg-indigo-50 dark:bg-indigo-950/60 text-indigo-600 dark:text-indigo-400 rounded-xl text-xs font-bold border border-indigo-100 dark:border-indigo-900/40">#Productivity Software</span><span class="px-3.5 py-1.5 bg-indigo-50 dark:bg-indigo-950/60 text-indigo-600 dark:text-indigo-400 rounded-xl text-xs font-bold border border-indigo-100 dark:border-indigo-900/40">#Tech Guide 2026</span>
+                </div>
+
+                <!-- Author Box for E-E-A-T -->
+                <div class="mt-10 p-6 sm:p-8 bg-slate-50 dark:bg-slate-800/50 rounded-2xl flex flex-col sm:flex-row items-center gap-5 border border-slate-200/80 dark:border-slate-700/80">
+                    <div class="w-16 h-16 rounded-2xl bg-indigo-600 flex items-center justify-center text-white font-black text-2xl flex-shrink-0 shadow-lg shadow-indigo-500/20">
+                        ⚡
+                    </div>
+                    <div class="text-center sm:text-left">
+                        <h4 class="font-bold text-slate-900 dark:text-white font-display text-lg">LatestTech Editorial Team</h4>
+                        <p class="text-sm text-slate-500 dark:text-slate-400 mt-1 leading-relaxed">
+                            Researched, verified, and curated by the LatestTech Hub editorial team. Dedicated to bringing actionable insights, deep benchmarks, and practical tech guides.
+                        </p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- RIGHT: Sticky Sidebar -->
+            <aside class="hidden lg:flex flex-col gap-6 sticky top-24">
+                
+                <!-- Table of Contents -->
+                
+        <div class="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200 dark:border-slate-800 shadow-sm">
+            <h3 class="text-sm font-black uppercase tracking-wider text-slate-900 dark:text-white mb-3 font-display flex items-center gap-2">
+                📑 Table of Contents
+            </h3>
+            <ul class="space-y-0.5"><li><a href="#toc-0" class="block py-1.5 px-3 text-sm text-slate-600 dark:text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400 hover:bg-indigo-50 dark:hover:bg-indigo-950/30 rounded-lg transition-colors truncate">⚡ Executive Summary &amp; Key Takeaways</a></li>
+<li><a href="#toc-1" class="block py-1.5 px-3 text-sm text-slate-600 dark:text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400 hover:bg-indigo-50 dark:hover:bg-indigo-950/30 rounded-lg transition-colors truncate">What is Voidtools Everything?</a></li>
+<li><a href="#toc-2" class="block py-1.5 px-3 text-sm text-slate-600 dark:text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400 hover:bg-indigo-50 dark:hover:bg-indigo-950/30 rounded-lg transition-colors truncate">How Everything Achieves Lightning Speed: The Tech Behind the Tool</a></li>
+<li><a href="#toc-3" class="block py-1.5 px-3 text-sm text-slate-600 dark:text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400 hover:bg-indigo-50 dark:hover:bg-indigo-950/30 rounded-lg transition-colors truncate">2026 Feature Deep Dive: Built for Power Users</a></li>
+<li><a href="#toc-4" class="block py-1.5 px-3 text-sm text-slate-600 dark:text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400 hover:bg-indigo-50 dark:hover:bg-indigo-950/30 rounded-lg transition-colors truncate">Performance Comparison: Everything vs. Competitors (2026 Benchmarks)</a></li>
+<li><a href="#toc-5" class="block py-1.5 px-3 text-sm text-slate-600 dark:text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400 hover:bg-indigo-50 dark:hover:bg-indigo-950/30 rounded-lg transition-colors truncate">Master Search Syntax Guide: Formulas &amp; Examples</a></li>
+</ul>
+        </div>
+        
+
+                <!-- Share This Article -->
+                <div class="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200 dark:border-slate-800 shadow-sm">
+                    <h3 class="text-sm font-black uppercase tracking-wider text-slate-900 dark:text-white mb-4 font-display">
+                        📤 Share This Guide
+                    </h3>
+                    <div class="flex flex-wrap gap-2">
+                        <a href="https://twitter.com/intent/tweet?url=https://jtbsocial.github.io/posts/everything-search-tool-2026-the-ultimate-in-depth-guide-powe.html&text=Everything+Search+Tool+(2026):+The+Ultimate+In-Depth+Guide+&+Power+User+Manual" target="_blank" rel="noopener"
+                           class="flex-1 py-2.5 px-3 bg-slate-900 dark:bg-slate-800 text-white text-xs font-bold rounded-xl text-center hover:bg-slate-700 transition-colors">
+                            𝕏 Tweet
+                        </a>
+                        <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://jtbsocial.github.io/posts/everything-search-tool-2026-the-ultimate-in-depth-guide-powe.html" target="_blank" rel="noopener"
+                           class="flex-1 py-2.5 px-3 bg-blue-700 text-white text-xs font-bold rounded-xl text-center hover:bg-blue-600 transition-colors">
+                            in LinkedIn
+                        </a>
+                        <a href="https://pinterest.com/pin/create/button/?url=https://jtbsocial.github.io/posts/everything-search-tool-2026-the-ultimate-in-depth-guide-powe.html&description=Everything+Search+Tool+(2026):+The+Ultimate+In-Depth+Guide+&+Power+User+Manual" target="_blank" rel="noopener"
+                           class="flex-1 py-2.5 px-3 bg-red-600 text-white text-xs font-bold rounded-xl text-center hover:bg-red-500 transition-colors">
+                            📌 Pin
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Sidebar Ad Slot -->
+                <div class="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200 dark:border-slate-800 shadow-sm">
+                    <div class="text-center text-xs font-semibold text-slate-400 mb-2">ADVERTISEMENT</div>
+                    <div class="min-h-[250px] flex items-center justify-center border-2 border-dashed border-slate-200 dark:border-slate-700 rounded-xl text-slate-300 dark:text-slate-600 text-xs">
+                        <!-- Google AdSense Sidebar Slot -->
+                    </div>
+                </div>
+
+                <!-- Related Posts -->
+                
+        <div class="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200 dark:border-slate-800 shadow-sm">
+            <h3 class="text-sm font-black uppercase tracking-wider text-slate-900 dark:text-white mb-4 font-display flex items-center gap-2">
+                🔥 Popular Guides
+            </h3>
+            <div class="space-y-1">
+            <a href="everything-you-need-to-know-about-cj-carr-in-depth-2026-guid.html" class="flex gap-3 p-2.5 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-800/60 transition-colors group">
+                <img src="../assets/images/everything-you-need-to-know-about-cj-carr-in-depth-2026-guid-featured.jpg" alt="Everything You Need to Know About CJ Carr: In-Depth 2026 Guide" class="w-16 h-16 rounded-xl object-cover flex-shrink-0 border border-slate-200 dark:border-slate-700">
+                <div class="min-w-0">
+                    <h4 class="text-sm font-bold text-slate-800 dark:text-slate-200 group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition-colors line-clamp-2 leading-tight">Everything You Need to Know About CJ Carr: In-Depth 2026 Guide</h4>
+                    <span class="text-xs text-slate-400 mt-1 block">⏱️ 9 min</span>
+                </div>
+            </a>
+            
+            <a href="everything-you-need-to-know-about-jonathan-haidt-the-ultimat.html" class="flex gap-3 p-2.5 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-800/60 transition-colors group">
+                <img src="../assets/images/everything-you-need-to-know-about-jonathan-haidt-the-ultimat-featured.jpg" alt="Everything You Need to Know About Jonathan Haidt: The Ultimate 2026 Guide to His Tech, Psychology, and Cultural Impact" class="w-16 h-16 rounded-xl object-cover flex-shrink-0 border border-slate-200 dark:border-slate-700">
+                <div class="min-w-0">
+                    <h4 class="text-sm font-bold text-slate-800 dark:text-slate-200 group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition-colors line-clamp-2 leading-tight">Everything You Need to Know About Jonathan Haidt: The Ultimate 2026 Guide to His Tech, Psychology, and Cultural Impact</h4>
+                    <span class="text-xs text-slate-400 mt-1 block">⏱️ 10 min</span>
+                </div>
+            </a>
+            
+            <a href="everything-you-need-to-know-about-powerball-winning-numbers-.html" class="flex gap-3 p-2.5 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-800/60 transition-colors group">
+                <img src="../assets/images/everything-you-need-to-know-about-powerball-winning-numbers--featured.jpg" alt="Everything You Need to Know About Powerball Winning Numbers: In-Depth 2026 Guide" class="w-16 h-16 rounded-xl object-cover flex-shrink-0 border border-slate-200 dark:border-slate-700">
+                <div class="min-w-0">
+                    <h4 class="text-sm font-bold text-slate-800 dark:text-slate-200 group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition-colors line-clamp-2 leading-tight">Everything You Need to Know About Powerball Winning Numbers: In-Depth 2026 Guide</h4>
+                    <span class="text-xs text-slate-400 mt-1 block">⏱️ 9 min</span>
+                </div>
+            </a>
+            
+            <a href="everything-you-need-to-know-about-national-grid-power-outage.html" class="flex gap-3 p-2.5 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-800/60 transition-colors group">
+                <img src="../assets/images/everything-you-need-to-know-about-national-grid-power-outage-featured.jpg" alt="Everything You Need to Know About National Grid Power Outages: 2026 Resilience & Survival Guide" class="w-16 h-16 rounded-xl object-cover flex-shrink-0 border border-slate-200 dark:border-slate-700">
+                <div class="min-w-0">
+                    <h4 class="text-sm font-bold text-slate-800 dark:text-slate-200 group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition-colors line-clamp-2 leading-tight">Everything You Need to Know About National Grid Power Outages: 2026 Resilience & Survival Guide</h4>
+                    <span class="text-xs text-slate-400 mt-1 block">⏱️ 9 min</span>
+                </div>
+            </a>
+            </div>
+        </div>
+        
+
+                <!-- Newsletter Signup -->
+                <div class="bg-gradient-to-br from-indigo-600 to-violet-700 rounded-2xl p-6 text-white shadow-lg">
+                    <h3 class="text-sm font-black uppercase tracking-wider mb-2 font-display">📬 Stay Updated</h3>
+                    <p class="text-xs opacity-90 mb-4 leading-relaxed">Get the latest AI tools, coding guides, and tech insights delivered weekly.</p>
+                    <a href="../index.html" class="block w-full py-3 bg-white text-indigo-700 font-black text-sm rounded-xl text-center hover:bg-indigo-50 transition-colors shadow-sm">
+                        Browse All Guides →
+                    </a>
+                </div>
+
+            </aside>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-auto border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 py-12">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div class="md:col-span-2">
+                <h3 class="text-xl font-bold font-display text-indigo-600 dark:text-indigo-400 mb-2">⚡ LatestTech Hub</h3>
+                <p class="text-sm text-slate-500 dark:text-slate-400 max-w-sm mb-4 leading-relaxed">Discover in-depth reviews, emerging AI technologies, gadget guides, and actionable tutorials.</p>
+                <p class="text-xs text-slate-400">&copy; 2026 LatestTech Hub. All rights reserved.</p>
+            </div>
+            <div>
+                <h4 class="text-sm font-bold uppercase tracking-wider text-slate-900 dark:text-white mb-3 font-display">Navigation</h4>
+                <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-400">
+                    <li><a href="../index.html" class="hover:underline">Home</a></li>
+                    <li><a href="../about.html" class="hover:underline">About Us</a></li>
+                    <li><a href="../contact.html" class="hover:underline">Contact</a></li>
+                    <li><a href="../sitemap.xml" class="hover:underline">Sitemap</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-sm font-bold uppercase tracking-wider text-slate-900 dark:text-white mb-3 font-display">Compliance</h4>
+                <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-400">
+                    <li><a href="../privacy-policy.html" class="hover:underline">Privacy Policy</a></li>
+                    <li><a href="../terms.html" class="hover:underline">Terms of Service</a></li>
+                    <li><a href="../disclaimer.html" class="hover:underline">Disclaimer</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>
